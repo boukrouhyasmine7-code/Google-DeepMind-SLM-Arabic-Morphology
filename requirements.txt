@@ -1,0 +1,11 @@
+# arabic-slm — Python dependencies
+# Tested against Python 3.10+
+
+numpy>=1.26.0
+pandas>=2.0.0
+requests>=2.31.0
+
+# Optional — required only if using Keras-based pad_sequences
+# in data_pipeline.py (the module ships its own _pad_sequences fallback)
+# keras>=3.0.0
+# tensorflow>=2.15.0
